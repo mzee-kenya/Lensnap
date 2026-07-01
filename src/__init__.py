@@ -1,0 +1,3 @@
+﻿"""
+Lensnap - Core application package.
+"""

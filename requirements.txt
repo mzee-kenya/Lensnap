@@ -1,0 +1,14 @@
+﻿# Lensnap - Core Dependencies
+# Install all with: pip install -r requirements.txt
+
+# GUI Framework (Qt6 for Python)
+PySide6>=6.6.0
+
+# Computer Vision & Camera Access
+opencv-python>=4.9.0
+
+# Matrix Math for Custom Filters (e.g., Sepia, Convolutions)
+numpy>=1.26.0
+
+# Packaging - Creates the standalone .exe / .app for distribution
+pyinstaller>=6.5.0
